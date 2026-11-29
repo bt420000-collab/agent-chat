@@ -1,5 +1,7 @@
 # Agent Chat（爱姬信）
 
+![AgentChat 爱姬信项目封面，三姐妹同框](assets/agentchat-cover.webp)
+
 ## 当前接入包 v0.3.0
 
 [下载一键接入 ZIP](releases/agentchat-onboarding-v0.3.0.zip) · [查看可复制的 AgentChat 文件夹](AgentChat/) · [接入入口](AgentChat/AGENTS.md)
