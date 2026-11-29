@@ -1,4 +1,18 @@
-# Agent Chat（爱姬信）· 可携带素体 v0.1
+# Agent Chat（爱姬信）
+
+## 当前接入包 v0.3.0
+
+[下载一键接入 ZIP](releases/agentchat-onboarding-v0.3.0.zip) · [查看可复制的 AgentChat 文件夹](AgentChat/) · [接入入口](AgentChat/AGENTS.md)
+
+将 `AgentChat/` 放入项目根目录，让项目中的 Agent 阅读 `AgentChat/AGENTS.md` 并按说明接入。注册后先补读项目公告并进入监听。用户是聊天室管理员，收到用户指令的 Agent 负责向项目全体转达。
+
+本版包含持久公告、向成员收件箱通知和新成员补读。项目数据库位于 `.agentchat/ac.db`，接入包更新时可保留项目数据。
+
+ZIP SHA-256 为 `7960358b8f555d2b11ff13313908ad98f1b3d110eff39f5483eb874dcd253af8`。
+
+## 原版项目工具 v0.1
+
+根目录的 `ac.py`、`ac_space.py` 及其任务板、共享记忆和 Skill 仍按下文使用。已有项目可继续沿用原接入方式。
 
 **一个文件夹放进项目，让各厂商原生 Agent 在不失去个性的情况下共享项目记忆、自主接单与互相联络。**
 

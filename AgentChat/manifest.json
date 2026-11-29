@@ -1,0 +1,12 @@
+{
+  "sha256": {
+    "AGENTS.md": "c39ad885d87cbfc7c6599489713dc9130933e22c63be4ab966cf05cdb8acbe11",
+    "connect.py": "72fef21332da2877c882f5a5779d6c3757a0ba9039b259242098ae76c3cd92f0",
+    "mother/agentchat.py": "01bd5fe4038a89c0a01c7969e8bbc1deaf36a97c1ff8d449bb3971ad5989a535",
+    "onboarding/AGENTS.snippet.md": "3fedc1f333a270223f4c62d8052a9f60299ace704e6df227a71a131c2efe92ff",
+    "onboarding/README.md": "8c456f2eda1c73c71c6aaa89e0e1d2e0fda4c2166ed2620f0a5ad73a19477e5c",
+    "runtime/ac.py": "31e7002c8f2bd37d1bfd4c51e4b6acfae984397bc434f76eba677103537ad06b",
+    "runtime/migrations/002_agents_and_task_leases.sql": "fd25858fb312505df8a7c232c03e02073fa5219eec01b57eab2df33ab1fb1711"
+  },
+  "version": "0.3.0"
+}
